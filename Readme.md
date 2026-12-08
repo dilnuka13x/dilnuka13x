@@ -52,7 +52,7 @@ I'm **Isara Dilnuka**, a Sri Lankan full-stack web developer, UI/UX and graphic 
 
 A selection of live applications and platforms from my development workspace.
 
-### <img src="https://mp-ims.web.app/logo.png" width="32" height="32" alt="" /> &nbsp; MP IMS
+### <img src="https://mp-ims.web.app/branding/light.png" width="32" height="32" alt="" /> &nbsp; MP IMS
 
 **Institutional Management System** · `Web App / PWA`
 
