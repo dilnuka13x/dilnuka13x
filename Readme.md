@@ -1,103 +1,172 @@
+<!-- ISARA DILNUKA | GitHub Profile README -->
+<!-- Standalone GitHub Flavored Markdown. No custom CSS or JavaScript required. -->
+
 <div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:071C16,45:087F5B,100:22C55E&amp;height=190&amp;section=header&amp;text=ISARA%20DILNUKA&amp;fontSize=43&amp;fontColor=FFFFFF&amp;fontAlignY=37&amp;animation=fadeIn&amp;desc=DESIGN%20%2F%20ENGINEERING%20%2F%20INNOVATION&amp;descSize=13&amp;descAlignY=58" width="100%" alt="Isara Dilnuka — Design, Engineering and Innovation" />
 
-  <!-- Sleek Glowing Animated Header -->
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:0D1117,30:0A84FF,70:34C759,100:BF5AF2&height=160&section=header&text=Isara%20Dilnuka&fontSize=42&fontColor=ffffff&animation=fadeIn" width="100%" alt="Header" />
-
-  <!-- Main Profile Avatar Logo -->
   <a href="https://isaradilnuka.web.app/">
-    <img src="https://isaradilnuka.web.app/titlebar.png" width="85" height="85" alt="Isara Dilnuka Logo" style="border-radius: 22px; margin-top: -30px;" />
+    <img src="https://isaradilnuka.web.app/titlebar.png" width="88" height="88" alt="Isara Dilnuka brand logo" />
   </a>
 
-  <br/><br/>
+  <h2>Full-Stack Developer &amp; Creative Technologist</h2>
 
-  <!-- Animated Typing SVG -->
   <a href="https://isaradilnuka.web.app/">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=30D158&center=true&vCenter=true&width=600&lines=Full-Stack+Web+Developer+%F0%9F%92%BB;UI%2FUX+%26+Graphic+Designer+%F0%9F%8E%A8;Creative+Technologist+%F0%9F%9A%80;Freelance+Creator+Since+2018+%E2%9A%A1" alt="Typing SVG" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=20&amp;pause=1200&amp;color=4ADE80&amp;center=true&amp;vCenter=true&amp;width=620&amp;height=45&amp;lines=Building+modern+web+applications;Engineering+digital+management+systems;Designing+intuitive+user+experiences;Turning+ideas+into+digital+products" />
+      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=20&amp;pause=1200&amp;color=087F5B&amp;center=true&amp;vCenter=true&amp;width=620&amp;height=45&amp;lines=Building+modern+web+applications;Engineering+digital+management+systems;Designing+intuitive+user+experiences;Turning+ideas+into+digital+products" alt="Web applications, digital systems, user experience and digital products" />
+    </picture>
   </a>
 
+  <p><b>Thoughtful design. Reliable engineering. Meaningful digital experiences.</b></p>
+  <p>Based in Sri Lanka 🇱🇰 · Freelance creator since 2018 · 50+ completed projects</p>
+
   <p>
-    <b>Crafting modern web apps, high-performance systems & fluid digital experiences.</b><br/>
-    <i>Based in Sri Lanka 🇱🇰 • 50+ Completed Projects</i>
+    <a href="https://isaradilnuka.web.app/"><img src="https://img.shields.io/badge/PORTFOLIO-087F5B?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Portfolio" /></a>
+    <a href="https://github.com/dilnuka13"><img src="https://img.shields.io/badge/CODE_HUB-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Primary GitHub" /></a>
+    <a href="mailto:in.fo.dilnuka@outlook.com"><img src="https://img.shields.io/badge/EMAIL-0078D4?style=for-the-badge&amp;logo=microsoftoutlook&amp;logoColor=white" alt="Email" /></a>
+    <a href="https://www.linkedin.com/in/isara-dilnuka-ab8161352/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
+    <a href="https://x.com/Dilnuka13x"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&amp;logo=x&amp;logoColor=white" alt="X" /></a>
   </p>
 
-  <!-- Connect & Social Badges -->
-  <p>
-    <a href="https://isaradilnuka.web.app/"><img src="https://img.shields.io/badge/Portfolio-Live_Site-34C759?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-    <a href="https://github.com/dilnuka13"><img src="https://img.shields.io/badge/Code_Hub-@dilnuka13-0A84FF?style=for-the-badge&logo=github&logoColor=white" alt="Active Projects Hub" /></a>
-    <a href="mailto:in.fo.dilnuka@outlook.com"><img src="https://img.shields.io/badge/Email-Outlook-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="Email" /></a>
-    <a href="https://www.linkedin.com/in/isara-dilnuka-ab8161352/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-    <a href="https://x.com/Dilnuka13x"><img src="https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
-  </p>
-
+  <sub><a href="#about-me">ABOUT</a> · <a href="#selected-work">PROJECTS</a> · <a href="#technology-stack">TECH STACK</a> · <a href="#github-ecosystem">GITHUB</a> · <a href="#github-activity">ACTIVITY</a></sub>
 </div>
 
 ---
 
-### 🌐 GitHub Ecosystem & Workspace
+## About Me
 
-> 🚀 **Primary Engineering Hub:** **[@dilnuka13](https://github.com/dilnuka13)** — *All active repositories, production builds, web applications & open-source codebases reside here.*
-> 
-> 🎨 **Portfolio & Design Lab:** **[@dilnuka13x](https://github.com/dilnuka13x)** — *Personal branding, design experiments & profile showcase.*
+I'm **Isara Dilnuka**, a Sri Lankan full-stack web developer, UI/UX and graphic designer, and independent digital creator. I combine software engineering with visual design to build practical, intuitive and performance-focused digital products.
+
+| Focus | What I build |
+| :--- | :--- |
+| **Web Engineering** | Responsive web apps, Progressive Web Apps and digital platforms |
+| **System Development** | Management systems, dashboards and workflow-driven applications |
+| **Interface Design** | User-centered UI/UX, visual identities and digital experiences |
+| **Cloud & Data** | Database-backed applications, authentication and cloud deployment |
+
+> **My approach:** Build with purpose, design with clarity, and keep improving.
 
 ---
 
-### 🛠️ Tech Stack & Toolkit
+## Selected Work
+
+A selection of live applications and platforms from my development workspace.
+
+### <img src="https://mp-ims.web.app/logo.png" width="32" height="32" alt="" /> &nbsp; MP IMS
+
+**Institutional Management System** · `Web App / PWA`
+
+A management platform focused on instructor accounts, institute operations and attendance workflows, with a responsive experience for desktop and mobile devices.
+
+[![Launch MP IMS](https://img.shields.io/badge/OPEN_APPLICATION-087F5B?style=flat-square&logo=googlechrome&logoColor=white)](https://mp-ims.web.app/)
+
+### <img src="https://dilnuka13.github.io/DE-NOVA-READER/logo.png" width="32" height="32" alt="" /> &nbsp; DE Education
+
+**Digital Learning Platform** · `EdTech`
+
+An educational platform for A/L students, bringing together past papers, marking schemes, AI agents and results-related resources.
+
+[![Open DE Education](https://img.shields.io/badge/OPEN_WEB_APP-087F5B?style=flat-square&logo=googlechrome&logoColor=white)](https://dilnuka13.github.io/AL/)
+[![Android APK](https://img.shields.io/badge/ANDROID_APK-166534?style=flat-square&logo=android&logoColor=white)](https://hppojrbfhzttzvlvovre.supabase.co/storage/v1/object/public/app-files/DE%20E%201.0v.apk)
+
+### <img src="https://dilnuka13.github.io/DE-NOVA-READER/logo.png" width="32" height="32" alt="" /> &nbsp; DE NOVA Reader
+
+**Browser-Based PDF Reader** · `Productivity`
+
+A minimalist, performance-focused PDF reading experience designed for straightforward document access in the browser.
+
+[![Launch NOVA Reader](https://img.shields.io/badge/OPEN_READER-087F5B?style=flat-square&logo=googlechrome&logoColor=white)](https://dilnuka13.github.io/DE-NOVA-READER/)
+
+### <img src="https://dmyc.space/assets/images/logo_1.png" width="32" height="32" alt="" /> &nbsp; DMY&amp;SC
+
+**Community Web Portal** · `Web Application`
+
+A modern digital portal designed to establish an accessible and professional online presence for the community.
+
+[![Visit DMY&SC](https://img.shields.io/badge/VISIT_WEBSITE-087F5B?style=flat-square&logo=googlechrome&logoColor=white)](https://dmyc.space/)
 
 <div align="center">
-
-  <p><b>💻 Frontend & Core</b></p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind,bootstrap,vite" alt="Frontend Tech" />
-  
-  <br/><br/>
-
-  <p><b>⚙️ Backend, Databases & Cloud</b></p>
-  <img src="https://skillicons.dev/icons?i=nodejs,php,python,firebase,supabase,mysql,postgres" alt="Backend & Cloud" />
-
-  <br/><br/>
-
-  <p><b>🎨 UI/UX & Creative Tools</b></p>
-  <img src="https://skillicons.dev/icons?i=figma,ps,pr,ai,git,github,vscode,postman,vercel" alt="Design & Tools" />
-
+  <a href="https://github.com/dilnuka13?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE_ALL_REPOSITORIES-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Explore all repositories" /></a>
 </div>
 
 ---
 
-### 🚀 Featured Live Projects & Systems
-
-| Project | Type | Description | Live Links |
-| :--- | :--- | :--- | :--- |
-| <img src="https://dmyc.space/assets/images/logo_1.png" width="34" height="34" align="center" /> **DMY&SC** | `Web Application` | Modern digital portal & community web presence | [🔗 Live Demo](https://dmyc.space/) |
-| <img src="https://dilnuka13.github.io/DE-NOVA-READER/logo.png" width="34" height="34" align="center" /> **DE Education** | `EdTech Platform` | A/L Past Papers, Schemes, AI Agents & Results | [🔗 Web App](https://dilnuka13.github.io/AL/) • [📱 APK](https://hppojrbfhzttzvlvovre.supabase.co/storage/v1/object/public/app-files/DE%20E%201.0v.apk) |
-| <img src="https://dilnuka13.github.io/DE-NOVA-READER/logo.png" width="34" height="34" align="center" /> **DE NOVA Reader** | `Productivity App` | Minimalist, high-performance browser PDF reader | [🔗 Launch App](https://dilnuka13.github.io/DE-NOVA-READER/) |
-| <img src="https://mp-ims.web.app/logo.png" width="34" height="34" align="center" /> **MP IMS** | `Management System` | Full-featured institutional management portal | [🔗 Live Demo](https://mp-ims.web.app/) |
-
-<div align="right">
-  <a href="https://github.com/dilnuka13?tab=repositories"><b>Explore all 50+ repositories on @dilnuka13 →</b></a>
-</div>
-
----
-
-### 📊 GitHub Activity & Analytics
+## Technology Stack
 
 <div align="center">
+  <h4>Frontend &amp; Web Engineering</h4>
+  <a href="https://github.com/dilnuka13?tab=repositories">
+    <img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind,bootstrap,vite&amp;perline=8" alt="HTML, CSS, JavaScript, React, Next.js, Tailwind CSS, Bootstrap, Vite" />
+  </a>
+
+  <h4>Backend, Databases &amp; Cloud</h4>
+  <img src="https://skillicons.dev/icons?i=nodejs,php,python,firebase,supabase,mysql,postgres&amp;perline=7" alt="Node.js, PHP, Python, Firebase, Supabase, MySQL, PostgreSQL" />
+
+  <h4>Design &amp; Creative Production</h4>
+  <img src="https://skillicons.dev/icons?i=figma,ps,ai,pr&amp;perline=4" alt="Figma, Photoshop, Illustrator, Premiere Pro" />
+
+  <h4>Development, Version Control &amp; Deployment</h4>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,vercel&amp;perline=5" alt="Git, GitHub, Visual Studio Code, Postman, Vercel" />
+</div>
+
+---
+
+## GitHub Ecosystem
+
+Two GitHub workspaces. One creative and engineering identity.
+
+| Workspace | Purpose |
+| :--- | :--- |
+| [![dilnuka13](https://img.shields.io/badge/@dilnuka13-087F5B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/dilnuka13) | **Primary Engineering Hub** — active repositories, production builds, web applications and open-source projects. |
+| [![dilnuka13x](https://img.shields.io/badge/@dilnuka13x-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/dilnuka13x) | **Portfolio & Design Lab** — personal branding, design experiments and profile showcase. |
+
+---
+
+## GitHub Activity
+
+<div align="center">
+  <p><b>Engineering activity on @dilnuka13</b></p>
   <a href="https://github.com/dilnuka13">
-    <img src="https://github-readme-stats.vercel.app/api?username=dilnuka13&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=30D158&icon_color=0A84FF&text_color=EBEBF5" alt="GitHub Stats" width="48%" />
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dilnuka13&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=30D158&text_color=EBEBF5" alt="Top Languages" width="48%" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=dilnuka13&amp;theme=github_dark" />
+      <img width="96%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=dilnuka13&amp;theme=github" alt="GitHub contribution overview" />
+    </picture>
   </a>
-  <br/><br/>
+  <br />
   <a href="https://github.com/dilnuka13">
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=dilnuka13&theme=tokyonight&hide_border=true&background=0D1117&ring=34C759&fire=FF9F0A&currStreakLabel=30D158" alt="GitHub Streak" width="97%" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=dilnuka13&amp;theme=github_dark" />
+      <img width="47%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=dilnuka13&amp;theme=github" alt="GitHub statistics" />
+    </picture>
   </a>
+  <a href="https://github.com/dilnuka13?tab=repositories">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=dilnuka13&amp;theme=github_dark" />
+      <img width="47%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=dilnuka13&amp;theme=github" alt="Public repositories by programming language" />
+    </picture>
+  </a>
+  <br />
+  <a href="https://github.com/dilnuka13">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=dilnuka13&amp;theme=github-dark-blue&amp;hide_border=true&amp;ring=22C55E&amp;fire=22C55E&amp;currStreakLabel=4ADE80" />
+      <img width="96%" src="https://streak-stats.demolab.com?user=dilnuka13&amp;theme=default&amp;hide_border=true&amp;ring=087F5B&amp;fire=087F5B&amp;currStreakLabel=087F5B" alt="GitHub contribution streak" />
+    </picture>
+  </a>
+  <br />
+  <sub>Public GitHub activity · Language breakdown reflects repositories, not proficiency.</sub>
+  <p><a href="https://github.com/dilnuka13">View primary profile</a> · <a href="https://github.com/dilnuka13x">View creative workspace</a></p>
 </div>
+
+<!-- Activity images use third-party public services and may occasionally be unavailable. -->
 
 ---
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:BF5AF2,50:0A84FF,100:34C759&height=100&section=footer" width="100%"/>
-  <p>
-    <b>Built with passion by Isara Dilnuka</b> • 
-    <a href="https://isaradilnuka.web.app/">Website</a> • 
-    <a href="https://github.com/dilnuka13">@dilnuka13</a> • 
-    <a href="https://github.com/dilnuka13x">@dilnuka13x</a>
-  </p>
+  <h2>Let's Build Something Meaningful.</h2>
+  <p>Have an idea, a project, or a creative challenge? Let's connect.</p>
+  <a href="https://isaradilnuka.web.app/"><img src="https://img.shields.io/badge/VISIT_MY_PORTFOLIO-087F5B?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Visit portfolio" /></a>
+  <a href="mailto:in.fo.dilnuka@outlook.com"><img src="https://img.shields.io/badge/GET_IN_TOUCH-181717?style=for-the-badge&amp;logo=minutemailer&amp;logoColor=white" alt="Get in touch" /></a>
+  <br /><br />
+  <sub>DESIGNED &amp; DEVELOPED BY <b>ISARA DILNUKA</b> · SRI LANKA 🇱🇰</sub>
+  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:071C16,45:087F5B,100:22C55E&amp;height=100&amp;section=footer" width="100%" alt="" />
 </div>
